@@ -47,7 +47,7 @@ try:
             B += [th1, tm]
     
     print(f'A) {A[0]} {add_s(A[0], 'hour')} and {A[1]} {add_s(A[1], 'minute')} need to pass before arrows will face the same direction!')
-    print(f'A) {A[0]} {add_s(A[0], 'hour')} and {A[1]} {add_s(A[1], 'minute')} need to pass before arrows will face the same direction!')
+    print(f'Б) {B[0]} {add_s(B[0], 'hour')} and {B[1]} {add_s(B[1], 'minute')} need to pass before arrows will face the same direction!')
 except ValueError:
     print('You have inserted not a whole number!')
 except Exception:
