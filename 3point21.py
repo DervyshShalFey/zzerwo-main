@@ -1,4 +1,4 @@
-#UNFINISHED
+
 try:
     a = input('Insert a: \'True\' or \'False\': ').strip(" ,.;:").capitalize()
     match a:
@@ -24,14 +24,14 @@ try:
     else:
         print('False')
 
-    print('Б) А и не (В и или не С);', end=' ')
-    if not (not a or not b) or a:
+    print('Б) a and not (b and or not c);', end=' ')
+    if a and not (b and not c):
         print('True')
     else:
         print('False')
 
-    print('B) not (not a or not b) and b;', end=' ')
-    if not (not a or not b) and b:
+    print('B) not (not a or b and c);', end=' ')
+    if not (not a or b and c):
         print('True')
     else:
         print('False')
